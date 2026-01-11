@@ -1,0 +1,10 @@
+{
+    "name": "checkpoint-node",
+    "version": "1.0.0",
+    "scripts": {
+        "start": "node app.js 5 10",
+        "server": "node server.js",
+        "buffer": "node buffer.js",
+        "file": "node fileHandler.js"
+    }
+}
